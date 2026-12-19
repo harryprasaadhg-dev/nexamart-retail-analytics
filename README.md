@@ -152,3 +152,38 @@ nexamart-retail-analytics/
 
 ### Sales & Profitability
 ![Sales & Profitability](powerbi/screenshots/Sales_Profitability.png)
+
+
+
+nexamart-retail-analytics/
+│
+├── business_requirements/
+│   ├── business_requirements.md
+│   ├── kpi_dictionary.md
+│   ├── project_charter.md
+│   └── stakeholder_requirements.md
+│
+├── database/
+│   ├── README.md
+│   └── nexamart_analytics.mwb
+│
+├── docs/
+│   ├── dashboard_status.md
+│   └── data_quality_notes.md
+│
+├── powerbi/
+│   └── screenshots/
+│       ├── Executive_Overview.png
+│       ├── Sales_Profitability.png
+│       └── README.md
+│
+├── sql/
+│   ├── README.md
+│   ├── 01_create_database.sql
+│   ├── 02_create_tables.sql
+│   ├── 03_validating_database.sql
+│   ├── 04 analysis.sql
+│   └── 06analasis.sql
+│
+└── README.md
+
