@@ -132,3 +132,23 @@ nexamart-retail-analytics/
 │   └── data_quality_notes.md
 └── README.md
 ```
+## Repository Status
+
+| Component | Status |
+|---|---|
+| Business Requirements | Completed |
+| KPI Dictionary | Completed |
+| MySQL Scripts | Uploaded |
+| Power BI Dashboard Screenshots | Uploaded |
+| Executive Overview | Completed |
+| Sales & Profitability | Completed |
+| Python Notebook | Pending |
+| Power BI Pages 3–5 | Planned |
+
+## Dashboard Screenshots
+
+### Executive Overview
+![Executive Overview](powerbi/screenshots/Executive_Overview.png)
+
+### Sales & Profitability
+![Sales & Profitability](powerbi/screenshots/Sales_Profitability.png)
