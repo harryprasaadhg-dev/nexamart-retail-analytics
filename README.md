@@ -120,41 +120,8 @@ The Power BI `.pbix` file may exceed GitHub's standard file-size limit. Check it
 
 ## Current repository structure
 
-```text
-nexamart-retail-analytics/
-├── business_requirements/
-│   ├── business_requirements.md
-│   ├── kpi_dictionary.md
-│   ├── project_charter.md
-│   └── stakeholder_requirements.md
-├── docs/
-│   ├── dashboard_status.md
-│   └── data_quality_notes.md
-└── README.md
-```
-## Repository Status
 
-| Component | Status |
-|---|---|
-| Business Requirements | Completed |
-| KPI Dictionary | Completed |
-| MySQL Scripts | Uploaded |
-| Power BI Dashboard Screenshots | Uploaded |
-| Executive Overview | Completed |
-| Sales & Profitability | Completed |
-| Python Notebook | Pending |
-| Power BI Pages 3–5 | Planned |
-
-## Dashboard Screenshots
-
-### Executive Overview
-![Executive Overview](powerbi/screenshots/Executive_Overview.png)
-
-### Sales & Profitability
-![Sales & Profitability](powerbi/screenshots/Sales_Profitability.png)
-
-
-
+```text 
 nexamart-retail-analytics/
 │
 ├── business_requirements/
@@ -186,4 +153,27 @@ nexamart-retail-analytics/
 │   └── 06analasis.sql
 │
 └── README.md
+
+```
+## Repository Status
+
+| Component | Status |
+|---|---|
+| Business Requirements | Completed |
+| KPI Dictionary | Completed |
+| MySQL Scripts | Uploaded |
+| Power BI Dashboard Screenshots | Uploaded |
+| Executive Overview | Completed |
+| Sales & Profitability | Completed |
+| Python Notebook | Pending |
+| Power BI Pages 3–5 | Planned |
+
+## Dashboard Screenshots
+
+### Executive Overview
+![Executive Overview](powerbi/screenshots/Executive_Overview.png)
+
+### Sales & Profitability
+![Sales & Profitability](powerbi/screenshots/Sales_Profitability.png)
+
 
